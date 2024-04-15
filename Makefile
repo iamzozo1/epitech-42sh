@@ -96,4 +96,4 @@ coverage:
 	all	clean fclean re debug $(NAME) coding_style tests_run coverage
 
 .SILENT :
-	all	clean fclean re debug $(NAME) coding_style tests_run coverage
+	coding_style
