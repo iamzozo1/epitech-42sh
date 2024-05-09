@@ -51,6 +51,7 @@
 // --> shell
 int my_sh(char **env);
 int end_shell(shell_info_t *my_shell);
+void disp_actual_dir(shell_info_t *my_shell);
 
 // --> init
 shell_info_t *init_shell_info_t(char **env);
@@ -72,6 +73,7 @@ int exec_alias(shell_info_t *my_shell, char *args);
 // --> color
 void set_color(char **args, shell_info_t *my_shell);
 int valid_color(char *color);
+void disp_color_help(void);
 
 // --> redirections
 char **check_redirect(char **args, shell_info_t *my_shell);
@@ -172,6 +174,10 @@ void auto_complete(shell_input_t *user_input, shell_info_t *my_shell);
 void set_local(char **args, shell_info_t *my_shell);
 void unset_local(char **args, shell_info_t *my_shell);
 char **replace_var(char **args, shell_info_t *my_shell);
+
+// --> test
+char **create_strstr(char *s1, char *s2, char *s3, char *s4);
+
 
 
 #endif
